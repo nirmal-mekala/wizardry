@@ -43,16 +43,16 @@ if command -v m >/dev/null 2>&1; then
   mmdd=$(date '+%m%d' | sed 's/^0*//')
   if [[ $mmdd -lt 300 || $mmdd -ge 1200 ]]; then
     printf "Setting the winter ❄️  background…\n"
-    m wallpaper "$HOME/Desktop/.bgs/winter.jpg"
+    m wallpaper --set "$HOME/Desktop/.bgs/winter.jpg"
   elif [[ $mmdd -ge 300 && $mmdd -lt 600 ]]; then
     printf "Setting the spring 🌱 background…\n"
-    m wallpaper "$HOME/Desktop/.bgs/spring.jpg"
+    m wallpaper --set "$HOME/Desktop/.bgs/spring.jpg"
   elif [[ $mmdd -ge 600 && $mmdd -lt 915 ]]; then
     printf "Setting the summer 😎 background…\n"
-    m wallpaper "$HOME/Desktop/.bgs/summer.jpg"
+    m wallpaper --set "$HOME/Desktop/.bgs/summer.jpg"
   elif [[ $mmdd -ge 915 || $mmdd -lt 1200 ]]; then
     printf "Setting the fall 🍂 background…\n"
-    m wallpaper "$HOME/Desktop/.bgs/fall.jpg"
+    m wallpaper --set "$HOME/Desktop/.bgs/fall.jpg"
   fi
 else
   printf "m-cli not installed! Skipping…\n"
