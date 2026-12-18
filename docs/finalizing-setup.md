@@ -7,8 +7,6 @@ to create an easy checklist.
 ## Neovim
 
 - [ ] Open `neovim` and let lazy.nvim install plugins.
-- [ ] Configure the AI plugin (see `nvim/lua/config/ai.lua.sample` in the
-      dotfiles).
 
 ## Alfred
 
@@ -33,39 +31,32 @@ to create an easy checklist.
 
 ### Configure Zen Extensions
 
-- [ ] Bitwarden (allow in private tabs)
-- [ ] AdBlocker Ultimate (allow in private tabs)
-- [ ] Blocksite (block youtube.com, do not allow in private tabs)
-
-## Configure iTerm
-
-- [ ] Profiles > Text > Use Fira Code Nerd Font as Font
-- [ ] Profiles > Text > unselect bold
-- [ ] Profiles > Window > put transparency to ~ 16
-- [ ] Profiles > Window > put blur to ~ 51
-- [ ] Appearance > General > Theme > use dark theme
-- [ ] Send text at start: tmux
-- [ ] open the `.itermcolors` file to get desired theme
+- [ ] Install Bitwarden (allow in private tabs)
+- [ ] Install AdBlocker Ultimate (allow in private tabs)
+- [ ] Install Blocksite (block youtube.com, do not allow in private tabs)
+- [ ] Install Vimium
 
 ## Rectangle
 
 - [ ] Configure to start at login.
 - [ ] Set up to use vimlike keybindings (control + option +) hjkl for left, down, up, right, and i top right u top left m bottom left , bottom
       right
+- [ ] Use a 10px gap
 
-## Organizer
+## Pensieve
 
-- [ ] Clone organizer directory.
-
-## Bitwarden
-
-- [ ] Log in to Bitwarden.
-
-## Todo.txt CLI
-
-- [ ] Point CLI to proper location.
+- [ ] Clone pensieve directory.
 
 ## Hidden Bar
 
 - [ ] Set to start on login.
 - [ ] Set to use full menu bar.
+
+## Rogue Amoeba
+
+- [ ] Install the version of Soundsource that I have a license for
+- [ ] Install the version of Loopback that I have a license for
+
+## Docker Config
+
+- [ ] Change docker detach keys: `~/.docker/config.json` > `detachKeys: 'ctrl-q,q'`

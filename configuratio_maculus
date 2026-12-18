@@ -136,6 +136,18 @@ chapter "Cleaning up Homebrew files…"
 brew cleanup 2> /dev/null
 
 ###############################################################################
+# SETUP: p10k
+###############################################################################
+
+chapter "Installing powerlevel10k"
+if [ ! -e "$HOME/powerlevel10k"]; then
+  echo_install "Cloning powerlevel10k to $HOME/powerlevel10k"
+  git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k
+else
+  print_success_muted "Powerlevel10k already installed. Skipped."
+fi
+
+###############################################################################
 # SETUP: Dotfiles
 ###############################################################################
 chapter "Setting up dotfiles…"
